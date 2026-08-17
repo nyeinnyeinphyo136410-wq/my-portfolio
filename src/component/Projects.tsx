@@ -1,5 +1,14 @@
 
     const projects = [
+         {
+    title: "MyShop",
+    
+    description:
+      "Online shopping website with product, cart, order and review system.",
+    tech: "React, TypeScript, Tailwind CSS, Firebase",
+    github: "https://github.com/nyeinnyeinphyo136410-wq/my-online-shop",
+    demo: "https://https://my-online-shop-nine.vercel.app/",
+  },
         {
             title: "portfolio Website",
             description: "A personal portfolio built with React & TypeScript.",
@@ -19,7 +28,7 @@
             demo:
             "https://my-react-app-one-indol.vercel.app/",
             github:
-            "https://github.com/nyeinnyeinphyo136410-wq/student-management",
+            "https://github.com/nyeinnyeinphyo136410-wq/my-react-app",
         },
     ];
     function Projects() {
@@ -32,15 +41,30 @@ return (
         <div 
         key={index}
         className="border rounded-lg shadow-lg p-6 hover:shadow-xl transition">
+             
+
             <h3 className="text-xl font-bold">{projects.title}</h3>
             <p className="mt-3 text-gray-600">{projects.description}</p>
+            <p className="mt-2">
+              Tech: {projects.tech}
+            </p>
+
+            <div className="mt-3">
+              <a
+                href={projects.github}
+                className="mr-5 text-blue-600"
+              >
+                GitHub
+              </a>
+
+              <a
+                href={projects.demo}
+                className="text-blue-600"
+              >
+                Live Demo
+              </a>
           
-             <a href={projects.demo}
-             target="_blank"
-             rel="noreferrer"
-            className="mt-5 bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-600">
-                View Projects
-            </a>
+             </div>
             </div>
     ))
 
